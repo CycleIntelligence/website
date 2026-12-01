@@ -1,8 +1,10 @@
 name: Deploy website
 
+# Unpublished for now (perki, 1 December 2026): the repo is private and the legal pages are drafts.
+# To publish: make the repo public (GitHub Free serves Pages from public repos only) and restore
+#   push:
+#     branches: [main]
 on:
-  push:
-    branches: [main]
   workflow_dispatch:
 
 # Least privilege: the job needs to read the repo and publish to Pages, nothing more.
