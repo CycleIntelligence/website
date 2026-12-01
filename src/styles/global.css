@@ -1,0 +1,46 @@
+@import "tailwindcss";
+
+/* Both fonts are self-hosted via @fontsource, on purpose: a webfont pulled from Google
+   would make every visit a request to a third party, and the privacy policy says this
+   site makes none. `npm run check` enforces it. */
+@import "@fontsource/montserrat/400.css";
+@import "@fontsource/montserrat/500.css";
+@import "@fontsource/montserrat/600.css";
+@import "@fontsource/montserrat/700.css";
+@import "@fontsource-variable/fraunces/opsz.css";
+
+/* Cycle Intelligence identity, as in the app: Dr Bouchard's dark green and the light
+   ground, Fraunces for titles, Montserrat for text. */
+@theme {
+  --color-primary: #085041;     /* dark green: headings, links, the header band */
+  --color-ground: #F4F2EC;      /* light: page background */
+  --color-ink: #1E2B27;         /* body text, derived from the green */
+  --color-muted: #55645E;       /* secondary text */
+  --color-line: #D8D3C6;        /* borders and rules */
+  --color-card: #FBFAF6;        /* cards, slightly lighter than the ground */
+  --color-accent: #903229;      /* the red of the logo's dot, used sparingly */
+
+  --font-sans: "Montserrat", ui-sans-serif, system-ui, -apple-system,
+               "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --font-serif: "Fraunces Variable", ui-serif, Georgia, "Times New Roman", serif;
+}
+
+html {
+  background-color: var(--color-ground);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  -webkit-text-size-adjust: 100%;
+}
+
+body { margin: 0; }
+
+a {
+  color: var(--color-primary);
+  text-underline-offset: 0.2em;
+}
+a:hover { text-decoration-thickness: 2px; }
+
+:focus-visible {
+  outline: 2px solid var(--color-primary);
+  outline-offset: 2px;
+}
