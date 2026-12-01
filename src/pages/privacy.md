@@ -45,7 +45,7 @@ We do not ask for your e-mail address, your date of birth, your location or your
 
 ### Without an account
 
-Your record is kept **on your device only**: in the browser's storage on the web, and in the phone app in the app's own storage, mirrored to the phone's native app storage so that it survives if the system clears the web view. On a phone, that storage may be included in the phone's own backups, according to your phone's settings. [[To check with the legal reviewer and before the App Store release: health data in iCloud backups.]]
+Your record is kept **on your device only**: in the browser's storage on the web, and in the phone app in the app's own storage, mirrored to the phone's native app storage so that it survives if the system clears the web view. In the iPhone app, that native storage is excluded from the phone's iCloud backup: a new phone restored from a backup starts without your record, so keep the app's backup file or connect your Health Data Safe account.
 
 None of your record is sent anywhere. To work, the app downloads public reference files from Health Data Safe (its platform information and its data dictionary); these requests contain nothing about you beyond what any web request carries, such as your IP address.
 
