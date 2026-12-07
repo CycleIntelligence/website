@@ -11,8 +11,8 @@ description: Cycle Intelligence is an app to chart the menstrual cycle, designed
 <p class="lead">Cycle Intelligence is an app to chart your menstrual cycle, day by day, on one clear chart. It was designed by Dr Thomas Bouchard to work with whichever way you chart, and it keeps your record in your hands.</p>
 
 <div class="actions">
-  <a class="button primary" href="https://cycleintelligence.github.io/app-web-prod/app/">Open the app</a>
-  <a class="button" href="https://cycleintelligence.github.io/app-web-prod/monitor/">Practitioner app</a>
+  <a class="button primary" href="https://app.cycleintelligence.com/app/">Open the app</a>
+  <a class="button" href="https://app.cycleintelligence.com/monitor/">Practitioner app</a>
 </div>
 
 ## What you chart
@@ -61,8 +61,8 @@ The app speaks English, French, Spanish and Italian.
 
 ## Where to use it
 
-- **On the web**, on your phone or computer: [open Cycle Intelligence](https://cycleintelligence.github.io/app-web-prod/app/).
-- **For practitioners**: [open Cycle Intelligence Monitor](https://cycleintelligence.github.io/app-web-prod/monitor/).
+- **On the web**, on your phone or computer: [open Cycle Intelligence](https://app.cycleintelligence.com/app/).
+- **For practitioners**: [open Cycle Intelligence Monitor](https://app.cycleintelligence.com/monitor/).
 - **On iPhone**: the app is coming. It is in beta testing through Apple's TestFlight.
 
 <p class="notice">Cycle Intelligence is a charting tool. It is not a contraceptive and it does not diagnose or treat any condition; for any medical question, talk to your health professional.</p>

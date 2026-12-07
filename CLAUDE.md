@@ -4,7 +4,7 @@ The source of the public website of **Cycle Intelligence**, the cycle-charting a
 Dr Thomas Bouchard, built on Health Data Safe. Astro static site, Markdown pages, published to
 GitHub Pages by `.github/workflows/deploy.yml` on every push to `main`.
 
-Today it is served as a GitHub project page at **https://cycleintelligence.github.io/website/**.
+It is served at its own domain, **https://www.cycleintelligence.com/**.
 
 **Many people editing this repo are not developers.** Explain in plain language, never assume
 git knowledge, and do the mechanical work for them. `README.md` is written for them; keep it so.

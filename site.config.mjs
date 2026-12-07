@@ -1,6 +1,7 @@
 // Where the site is served. The only two values to change when the address changes.
 //
-// Today: a GitHub "project page", https://cycleintelligence.github.io/website/
+// Today (since 7 December 2026): the custom domain https://www.cycleintelligence.com (public/CNAME).
+// Before: a GitHub "project page", https://cycleintelligence.github.io/website/
 //   SITE = 'https://cycleintelligence.github.io', BASE = '/website'
 //
 // Later, on a custom domain (for example https://www.cycleintelligence.org):
@@ -11,5 +12,5 @@
 // Every internal link is written from the root ("/privacy") in the pages: the build
 // prefixes BASE itself, so the pages never change when the address does.
 
-export const SITE = 'https://cycleintelligence.github.io';
-export const BASE = '/website';
+export const SITE = 'https://www.cycleintelligence.com';
+export const BASE = '/';

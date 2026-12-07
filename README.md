@@ -2,7 +2,7 @@
 
 The source of the public website of **Cycle Intelligence**, the cycle-charting app by
 Dr Thomas Bouchard, built on Health Data Safe. It is served at
-**https://cycleintelligence.github.io/website/**.
+**https://www.cycleintelligence.com/**.
 
 Five pages: a home page presenting the app, a privacy policy, terms of use, legal information
 and a "page not found" page. You do **not** need to be a developer to change it: Claude Code,
@@ -30,7 +30,7 @@ npm install
 npm run dev
 ```
 
-Open the address it prints (http://localhost:4321/website/) in your browser. The page refreshes
+Open the address it prints (http://localhost:4321/) in your browser. The page refreshes
 by itself as the text changes. Press `Ctrl+C` in the Terminal to stop.
 
 ## Change the text
